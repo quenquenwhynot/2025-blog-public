@@ -38,7 +38,7 @@ export default function CalendarCard() {
 				<h3 className='text-secondary text-sm' title={timeZone ? `当地时间 · ${timeZone}` : '当地时间'}>
 					{now ? `${now.format('YYYY/M/D')} ${now.format('ddd')}` : '\u00a0'}
 				</h3>
-				<ul className={cn('text-secondary mt-3 grid h-[206px] flex-1 grid-cols-7 gap-2 text-sm', (styles.height < 240 || styles.width < 240) && 'text-xs')}>
+				<ul className={cn('text-secondary mt-3 grid flex-1 grid-cols-7 gap-2 text-sm', (styles.height < 240 || styles.width < 240) && 'text-xs')}>
 					{new Array(7).fill(0).map((_, index) => {
 						const isCurrentWeekday = index === currentWeekday
 						return (
