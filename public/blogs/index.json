@@ -1,5 +1,14 @@
 [
   {
+    "slug": "qq-2026-web-testing-evidence",
+    "title": "网站验证挡住自动化时，测试结果该怎么写",
+    "date": "2026-12-29T16:47",
+    "category": "学习笔记",
+    "tags": ["软件测试", "Web 测试", "Selenium"],
+    "summary": "从一次租房网站测试学习区分匹配结果、页面状态与受阻的自动化复测。",
+    "hidden": false
+  },
+  {
     "slug": "qq-2026-coverage-branches",
     "title": "行覆盖率 100% 之后，我还漏了两个分支",
     "date": "2026-12-15T16:51",
